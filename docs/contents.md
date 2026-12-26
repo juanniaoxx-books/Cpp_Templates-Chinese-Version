@@ -192,17 +192,17 @@
 </div>
 <a class="toc-ch" href="../chapters/ch19/"><span class="toc-ch-no">第 19 章</span><span class="toc-ch-title">实现 traits</span><span class="toc-ch-en">Implementing Traits</span></a>
 <div class="toc-secs">
-<a href="../chapters/ch19/#191-一个示例累加一个序列">19.1 一个示例：累加一个序列</a>
-<a href="../chapters/ch19/#192-萃取与策略及策略类之比较">19.2 萃取与策略及策略类之比较</a>
-<a href="../chapters/ch19/#193-类型函数">19.3 类型函数</a>
-<a href="../chapters/ch19/#194-基于-sfinae-的萃取">19.4 基于 SFINAE 的萃取</a>
-<a href="../chapters/ch19/#195-isconvertiblet">19.5 IsConvertibleT</a>
-<a href="../chapters/ch19/#196-检测成员">19.6 检测成员</a>
-<a href="../chapters/ch19/#197-其他萃取技术">19.7 其他萃取技术</a>
-<a href="../chapters/ch19/#198-类型分类">19.8 类型分类</a>
-<a href="../chapters/ch19/#199-策略萃取">19.9 策略萃取</a>
-<a href="../chapters/ch19/#1910-标准库中的类型萃取">19.10 标准库中的类型萃取</a>
-<a href="../chapters/ch19/#1911-后记">19.11 后记</a>
+<a href="../chapters/ch19/191-一个示例累加一个序列/">19.1 一个示例：累加一个序列</a>
+<a href="../chapters/ch19/192-萃取与策略及策略类之比较/">19.2 萃取与策略及策略类之比较</a>
+<a href="../chapters/ch19/193-类型函数/">19.3 类型函数</a>
+<a href="../chapters/ch19/194-基于-sfinae-的萃取/">19.4 基于 SFINAE 的萃取</a>
+<a href="../chapters/ch19/195-isconvertiblet/">19.5 IsConvertibleT</a>
+<a href="../chapters/ch19/196-检测成员/">19.6 检测成员</a>
+<a href="../chapters/ch19/197-其他萃取技术/">19.7 其他萃取技术</a>
+<a href="../chapters/ch19/198-类型分类/">19.8 类型分类</a>
+<a href="../chapters/ch19/199-策略萃取/">19.9 策略萃取</a>
+<a href="../chapters/ch19/1910-标准库中的类型萃取/">19.10 标准库中的类型萃取</a>
+<a href="../chapters/ch19/1911-后记/">19.11 后记</a>
 </div>
 <a class="toc-ch" href="../chapters/ch20/"><span class="toc-ch-no">第 20 章</span><span class="toc-ch-title">基于类型属性的重载</span><span class="toc-ch-en">Overloading on Type Properties</span></a>
 <div class="toc-secs">

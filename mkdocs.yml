@@ -32,6 +32,7 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.tracking
@@ -92,7 +93,19 @@ nav:
       - 第 17 章　未来方向: chapters/ch17.md
   - 第3卷　模板与设计:
       - 第 18 章　模板的多态威力: chapters/ch18.md
-      - 第 19 章　实现 traits: chapters/ch19.md
+      - 第 19 章　实现 traits:
+          - "章首与导读": chapters/ch19/index.md
+          - "19.1 一个示例：累加一个序列": chapters/ch19/191-一个示例累加一个序列.md
+          - "19.2 萃取与策略及策略类之比较": chapters/ch19/192-萃取与策略及策略类之比较.md
+          - "19.3 类型函数": chapters/ch19/193-类型函数.md
+          - "19.4 基于 SFINAE 的萃取": chapters/ch19/194-基于-sfinae-的萃取.md
+          - "19.5 IsConvertibleT": chapters/ch19/195-isconvertiblet.md
+          - "19.6 检测成员": chapters/ch19/196-检测成员.md
+          - "19.7 其他萃取技术": chapters/ch19/197-其他萃取技术.md
+          - "19.8 类型分类": chapters/ch19/198-类型分类.md
+          - "19.9 策略萃取": chapters/ch19/199-策略萃取.md
+          - "19.10 标准库中的类型萃取": chapters/ch19/1910-标准库中的类型萃取.md
+          - "19.11 后记": chapters/ch19/1911-后记.md
       - 第 20 章　基于类型属性的重载: chapters/ch20.md
       - 第 21 章　模板与继承: chapters/ch21.md
       - 第 22 章　桥接静态多态与动态多态: chapters/ch22.md
@@ -146,3 +159,4 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/chapter-redirect.js
