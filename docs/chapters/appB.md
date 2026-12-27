@@ -55,11 +55,11 @@ v.front()   // 产生一个左值，因为返回类型是左值引用
 
 ## B.2 C++11 以来的值类别 {#b2-c11-以来的值类别}
 
-C++11 为支持**移动语义**（move semantics）而引入右值引用时，把表达式划分为左值与右值的传统做法已不足以描述 C++11 的全部语言行为。因此 C++ 标准化委员会重新设计了值类别体系，它以三个核心类别和两个复合类别为基础（如图 B.1 所示）。核心类别是：左值、**纯右值**（prvalue，“pure rvalue”）和**将亡值**（xvalue）。复合类别是：**泛左值**（glvalue，“generalized lvalue”，即左值与将亡值的并集）和右值（将亡值与纯右值的并集）。
+C++11 为支持**移动语义**（move semantics）而引入右值引用时，把表达式划分为左值与右值的传统做法已不足以描述 C++11 的全部语言行为。因此 C++ 标准化委员会重新设计了值类别体系，它以三个核心类别和两个复合类别为基础（如[图 B.1](appB.md#fig-b-1) 所示）。核心类别是：左值、**纯右值**（prvalue，“pure rvalue”）和**将亡值**（xvalue）。复合类别是：**泛左值**（glvalue，“generalized lvalue”，即左值与将亡值的并集）和右值（将亡值与纯右值的并集）。
 
 注意，所有表达式仍然非左值即右值，只是“右值”这一类别现在被进一步细分了。
 
-<figure class="book-figure">
+<figure class="book-figure" id="fig-b-1">
   <img class="zoomable" src="../../images/appB/fig-B-1.png" alt="图 B.1 C++11 以来的值类别。" loading="lazy" decoding="async">
   <figcaption>图 B.1　C++11 以来的值类别。</figcaption>
 </figure>
@@ -256,7 +256,7 @@ int&& rref3 = xvalue();   // 可以：右值引用可以绑定到将亡值
 ```
 
 !!! note "注 B.1　“将亡值”这个译名"
-    xvalue 中的字母“x”源自 eXpiring value，意为“即将过期的值”。中文文献也有把它译作“消亡值”的，本书统一作“将亡值”，与第 6 章保持一致。
+    xvalue 中的字母“x”源自 eXpiring value，意为“即将过期的值”。中文文献也有把它译作“消亡值”的，本书统一作“将亡值”，与[第 6 章](ch06.md)保持一致。
 
 [^1]: 用户定义的字面量可能产生左值，也可能产生右值，取决于相关联的字面量运算符的返回类型。
 

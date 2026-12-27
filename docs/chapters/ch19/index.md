@@ -8,7 +8,7 @@ title: "第 19 章 实现 traits"
 
 <div class="chap-meta"><span>约 2.7 万字</span><span>阅读约 63 分钟</span><span>无图表</span></div>
 
-> 原书章节：第 19 章 Implementing Traits（原书第 2 版，2017）  
+> 原书章节：[第 19 章](index.md) Implementing Traits（原书第 2 版，2017）  
 > 术语约定：专业术语首次出现时以「中文（English）」标注，其后按附录术语表统一；C++ 关键字、标识符、标准库组件名保留原文。
 
 !!! abstract "本章导读"

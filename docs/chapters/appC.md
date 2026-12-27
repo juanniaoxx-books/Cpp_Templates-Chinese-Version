@@ -546,7 +546,7 @@ void activate(IndirectFunctor const& funcObj)
 调用 `funcObj(3, 5)` 被当作携带三个实参的调用：`funcObj`、`3` 和 `5`。可行的候选函数包括成员 `operator()`（它被视为具有 `IndirectFunctor const&`、`double` 和 `double` 三个形参类型），以及一个形参类型为 `FuncType*`、`double` 和 `int` 的代理函数。这个代理函数对隐含形参的匹配更差（因为它需要一次用户定义转换），但对最后一个形参的匹配更好；于是这两个候选无法排出优劣，该调用因而具有二义性。
 
 !!! note "注 C.2　「代理函数」与「代理调用函数」"
-    第 11 章把 surrogate call function 译为「代理调用函数」，而本节原文简称 surrogate function。为避免同一机制在书中出现两个名字，译文将其统一作「代理调用函数」，行文或简称「代理函数」，二者同指。
+    [第 11 章](ch11.md)把 surrogate call function 译为「代理调用函数」，而本节原文简称 surrogate function。为避免同一机制在书中出现两个名字，译文将其统一作「代理调用函数」，行文或简称「代理函数」，二者同指。
 
 代理函数处于 C++ 最晦涩的角落之中，实践中极少出现（这倒是件幸事）。
 
